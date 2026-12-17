@@ -1,0 +1,6 @@
+{
+  "name": "ULTRON AI",
+  "description": "Futuristic JARVIS-inspired AI voice assistant with animated arc reactor HUD, Gemini intelligence, and Android control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
